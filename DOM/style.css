@@ -1,0 +1,4 @@
+body { font-family: Arial; padding: 20px; }
+#container { margin-top: 10px; }
+.item { padding: 8px; margin: 4px 0; background: #f2f2f2; border-radius: 6px; }
+.red { color: crimson; }

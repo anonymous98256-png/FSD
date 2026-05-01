@@ -1,0 +1,75 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:#1e1e1e;
+  color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+  width:100%;
+  background:#79c6a7;
+  padding:18px 40px;
+  display:flex;
+  gap:30px;
+  align-items:center;
+}
+
+.navbar a{
+  text-decoration:none;
+  color:#1a3cff;
+  font-weight:600;
+  font-size:16px;
+}
+
+.navbar a:hover{
+  text-decoration:underline;
+}
+
+/* MAIN PAGE CONTAINER */
+
+.container{
+  padding:50px 60px;
+}
+
+/* PAGE TITLE */
+
+.title{
+  font-size:55px;
+  margin-bottom:35px;
+}
+
+/* LOCATION INFO BOX */
+
+.infoBox{
+  background:#2a2a2a;
+  padding:25px;
+  border-radius:10px;
+  margin-bottom:50px;
+  line-height:1.8;
+  max-width:900px;
+}
+
+/* STUDENT CARD */
+
+.studentCard{
+  background:#2a2a2a;
+  padding:30px;
+  border-radius:12px;
+  width:350px;
+  box-shadow:0px 8px 20px rgba(0,0,0,0.4);
+}
+
+.studentCard h2{
+  margin-bottom:20px;
+}
+
+.studentCard p{
+  margin-bottom:10px;
+}

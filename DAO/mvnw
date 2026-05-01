@@ -1,0 +1,22 @@
+#!/usr/bin/env sh
+MAVEN_WRAPPER_PARENTDIR="${0%/*}"
+if [ -z "$MAVEN_WRAPPER_PARENTDIR" ]; then
+  MAVEN_WRAPPER_PARENTDIR="."
+fi
+MVNW_HOME="$MAVEN_WRAPPER_PARENTDIR/.mvn/wrapper"
+MVNW_JAR="$MVNW_HOME/maven-wrapper.jar"
+if [ ! -f "$MVNW_JAR" ]; then
+  echo "Downloading the Maven Wrapper..."
+  # Attempt to download maven-wrapper.jar from Maven central
+  MVNW_URL="https://repo1.maven.org/maven2/org/apache/maven/wrapper/maven-wrapper/0.5.6/maven-wrapper-0.5.6.jar"
+  mkdir -p "$MVNW_HOME"
+  if command -v curl >/dev/null 2>&1; then
+    curl -s -f -L -o "$MVNW_JAR" "$MVNW_URL" || exit 1
+  elif command -v wget >/dev/null 2>&1; then
+    wget -q -O "$MVNW_JAR" "$MVNW_URL" || exit 1
+  else
+    echo "curl or wget required to download the Maven wrapper jar. Please install Maven or provide the jar at $MVNW_JAR." >&2
+    exit 1
+  fi
+fi
+java -jar "$MVNW_JAR" "$@"
